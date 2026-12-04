@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>All Laptops | Electronics Planet</title><link rel="stylesheet" href="css/style.css"></head>
+<body><div id="site-header"></div>
+<main class="container">
+  <section class="page-heading"><div><span class="eyebrow">POWER YOUR POSSIBILITIES</span><h1>Explore <span>All Laptops</span></h1><p>Find the right laptop for work, gaming, creativity and everything in between.</p></div><div class="heading-chip">Premium technology, better choice</div></section>
+  <section class="category-strip"><a class="category-tile active" href="index.html"><span>▣</span><b>All Laptops</b><small>Everyday to premium</small></a><a class="category-tile" href="gaming.html"><span>🎮</span><b>Gaming</b><small>Performance unleashed</small></a><a class="category-tile" href="business.html"><span>💼</span><b>Business</b><small>Work without limits</small></a></section>
+  <section class="catalog">
+    <aside class="filters"><div class="filter-title"><h3>Filters</h3><button id="clearFilters" class="text-btn">Clear all</button></div>
+      <label class="field-label" for="searchInput">Search laptops</label><input id="searchInput" class="control" placeholder="e.g. ASUS, Core i7...">
+      <div class="filter-group"><h4>Brand</h4><div id="brandFilters" class="check-list"></div></div>
+      <div class="filter-group"><h4>Price range</h4><div class="range-label"><span>₹30,000</span><strong id="priceValue">₹2,00,000</strong></div><input id="priceRange" type="range" min="30000" max="200000" step="5000" value="200000"></div>
+      <div class="filter-group"><h4>RAM</h4><div class="check-list"><label><input type="checkbox" name="ram" value="8"> 8 GB</label><label><input type="checkbox" name="ram" value="16"> 16 GB</label><label><input type="checkbox" name="ram" value="32"> 32 GB</label></div></div>
+      <div class="filter-group"><h4>Category</h4><div class="check-list"><label><input type="checkbox" name="category" value="Gaming"> Gaming</label><label><input type="checkbox" name="category" value="Business"> Business</label><label><input type="checkbox" name="category" value="Everyday"> Everyday</label></div></div>
+    </aside>
+    <div class="product-area"><div class="results-bar"><div><h2>All laptops</h2><p id="resultCount">Loading products...</p></div><select id="sortSelect" class="control sort-select"><option value="featured">Sort: Featured</option><option value="low">Price: Low to High</option><option value="high">Price: High to Low</option><option value="rating">Top Rated</option><option value="name">Name: A to Z</option></select></div>
+      <div id="productGrid" class="product-grid"></div><div id="emptyState" class="empty-state" hidden><h3>No laptops found</h3><p>Try changing your search or filters.</p></div>
+    </div>
+  </section>
+</main><div id="site-footer"></div><script src="js/products.js"></script><script src="js/app.js"></script></body></html>
