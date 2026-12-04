@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Electronics Planet — Explore, Learn, Innovate.">
+  <title>Electronics Planet | Explore • Learn • Innovate</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="topbar">WELCOME TO ELECTRONICS PLANET <span>EXPLORE • LEARN • INNOVATE</span></div>
+  <header class="header">
+    <a class="brand" href="#home"><img src="assets/electronics-planet-logo.webp" alt="Electronics Planet logo"></a>
+    <button class="menu" id="menuBtn" aria-label="Open menu">☰</button>
+    <nav id="nav"><a href="#home">Home</a><a href="#products">Laptops</a><a href="#categories">Categories</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+    <div class="header-actions"><button id="searchBtn" class="search-icon" aria-label="Search">⌕</button><a href="#account">Account</a><a href="#cart" class="cart-link">Cart <b id="cartCount">0</b></a></div>
+  </header>
+  <div class="searchbar" id="searchbar"><input id="searchInput" placeholder="Search laptops..." aria-label="Search laptops"><button id="doSearch">Search</button></div>
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy"><p class="kicker">YOUR TECH JOURNEY STARTS HERE</p><h1>Power your ideas.<br><em>Upgrade your world.</em></h1><p>Discover technology that keeps you learning, creating, working and playing without limits.</p><div class="actions"><a class="btn primary" href="#products">Explore Laptops ↗</a><a class="btn outline" href="#categories">Browse Categories</a></div><small>EXPLORE • LEARN • INNOVATE</small></div>
+      <div class="hero-art"><div class="orbit"></div><div class="planet">EP<span>✦</span></div><div class="art-label">TECHNOLOGY FOR<br><b>WHAT'S NEXT</b></div></div>
+    </section>
+    <section class="benefits"><div><b>01</b> Discover new technology</div><div><b>02</b> Choose your ideal laptop</div><div><b>03</b> Make ideas happen</div></section>
+    <section class="section" id="categories"><div class="section-title"><div><p class="kicker">FIND YOUR MATCH</p><h2>Explore by <em>category</em></h2></div><p>Choose a laptop category that fits the way you work, learn and play.</p></div>
+      <div class="category-grid"><a class="category everyday" href="#products" data-category="Everyday"><small>01 / EVERYDAY</small><strong>Everyday<br>Essentials</strong><span>↗</span></a><a class="category gaming" href="#products" data-category="Gaming"><small>02 / GAMING</small><strong>Gaming<br>Machines</strong><span>↗</span></a><a class="category business" href="#products" data-category="Business"><small>03 / BUSINESS</small><strong>Business<br>Power</strong><span>↗</span></a></div>
+    </section>
+    <section class="section products" id="products"><div class="section-title"><div><p class="kicker">HANDPICKED FOR YOU</p><h2>Featured <em>laptops</em></h2></div><p>Sample products for the project prototype.</p></div>
+      <div class="filters"><button class="filter active" data-filter="All">All</button><button class="filter" data-filter="Everyday">Everyday</button><button class="filter" data-filter="Gaming">Gaming</button><button class="filter" data-filter="Business">Business</button></div>
+      <div class="product-grid" id="productGrid">
+        <article class="product" data-category="Everyday" data-name="NovaBook Air 14"><div class="product-visual visual-one"><label>POPULAR</label><div class="laptop"><div>EP</div></div></div><div class="product-info"><small>EVERYDAY • 14-INCH</small><h3>NovaBook Air 14</h3><p>Lightweight performance for study and daily work.</p><div class="price-row"><b>₹54,990</b><button class="add" data-name="NovaBook Air 14">+</button></div></div></article>
+        <article class="product" data-category="Gaming" data-name="Vortex G16"><div class="product-visual visual-two"><label>PERFORMANCE</label><div class="laptop"><div>V</div></div></div><div class="product-info"><small>GAMING • 16-INCH</small><h3>Vortex G16</h3><p>Immersive visuals for demanding games.</p><div class="price-row"><b>₹89,990</b><button class="add" data-name="Vortex G16">+</button></div></div></article>
+        <article class="product" data-category="Business" data-name="CorePro 15"><div class="product-visual visual-three"><label>WORK READY</label><div class="laptop"><div>CORE</div></div></div><div class="product-info"><small>BUSINESS • 15-INCH</small><h3>CorePro 15</h3><p>A dependable companion for productivity.</p><div class="price-row"><b>₹67,490</b><button class="add" data-name="CorePro 15">+</button></div></div></article>
+      </div><p class="note">Product names, prices and illustrations are demonstration content and can be replaced with approved product data.</p>
+    </section>
+    <section class="banner" id="about"><div><p class="kicker">THE ELECTRONICS PLANET PROMISE</p><h2>Curiosity today.<br><em>Innovation tomorrow.</em></h2></div><p>The right technology can turn a great idea into something real. Find your next step with Electronics Planet.</p><a class="btn light" href="#products">Find your device ↗</a></section>
+    <section class="section account" id="account"><div><p class="kicker">ACCOUNT AREA — UI PLACEHOLDER</p><h2>Your account, <em>your tech.</em></h2><p>Login, registration and profile functionality will be connected by Developer 3.</p></div><a class="btn primary" href="#contact">Contact the team</a></section>
+    <section class="section cart" id="cart"><div><p class="kicker">YOUR SELECTION</p><h2>Shopping <em>cart</em></h2><p id="cartItems">Your cart is empty. Add a laptop to get started.</p></div></section>
+  </main>
+  <footer id="contact"><div class="footer-main"><div><img src="assets/electronics-planet-logo.webp" alt="Electronics Planet"><p>Explore • Learn • Innovate</p><small>Technology for your next big idea.</small></div><div><b>EXPLORE</b><a href="#home">Home</a><a href="#products">Laptops</a><a href="#categories">Categories</a></div><div><b>INFORMATION</b><a href="#about">About Us</a><a href="#contact">Contact</a><a href="#contact">FAQs</a></div><div><b>GET IN TOUCH</b><a href="mailto:hello@electronicsplanet.example">hello@electronicsplanet.example</a><small>Replace this demo email with the official support address.</small></div></div><div class="copyright">© 2026 Electronics Planet. All rights reserved. <span>EXPLORE • LEARN • INNOVATE</span></div></footer>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="script.js"></script>
+</body></html>
